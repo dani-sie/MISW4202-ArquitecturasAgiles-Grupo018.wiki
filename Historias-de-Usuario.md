@@ -1,6 +1,6 @@
 ## Listado de historias de usuario
 
-| Código | Nombre | Stakeholder | Descripción | Responsable | 
+| Código | Stakeholder | Nombre | Descripción | Responsable | 
 |--------|--------|-------------|-------------|-------------|
 | [HU001](HU001) |Vendedor|Creación de Clientes|Como vendedor quiero tener una interfaz mobile para registrar clientes nuevos junto con toda su información relevante y su geolocalización. | |
 | [HU002](HU002) |Vendedor|Consulta de Inventario|Como vendedor quiero poder consultar en tiempo real el inventario de productos disponibles para poder información real a mi cliente | |
