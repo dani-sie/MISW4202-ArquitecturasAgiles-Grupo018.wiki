@@ -28,10 +28,3 @@
 | Independiente |  | |
 
 
-| Criterio      | Comentario                                        | Realizado por         |
-|---------------|---------------------------------------------------|-----------------------|
-| Forma         |  | |
-| Completo      |  | |
-| Consistente   |  | |
-| Independiente |  | |
-
