@@ -1,5 +1,12 @@
 ### Contexto General
 
+### Problemas A Resolver
+CCP es una empresa que comercializa productos de consumo y está involucrada en áreas clave de la cadena de suministro tales como compras, logística, almacenamiento, distribución y ventas. 
+La empresa desea sistematizar y automatizar los diferentes procesos de negocio involucrados en estas actividades para evitar la manualidad y que la información fluya de manera ágil y oportuna hacia todos los stakeholders de la organización y les ayude a tomar mejores decisiones en sus procesos de negocio.
+
+
+
+### Enunciado
 La compañía comercializadora de productos CCP, es una empresa dedicada a la distribución y venta de productos de consumo masivo con presencia en varios países. Los procesos de CCP se centran en tres grandes áreas: compra de productos a los fabricantes y su posterior almacenamiento; venta de los productos a las grandes superficies, supermercados, autoservicios y tiendas a nivel nacional; y entrega de los productos vendidos a los establecimientos. CCP cuenta con presencia en 5 países y en cada país cuenta en promedio con 6 grandes bodegas, distribuidas estratégicamente en zonas geográficas relevantes en cada país. 
 
 *5000 referencias de productos (SKU) 
