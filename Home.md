@@ -4,7 +4,7 @@
 |Nombre               |GitHub|Correo             |
 |---------------------|--------------------------|--------------------------|
 |Daniel Sierra Rincón |@dani-sie|dani-sie@uniandes.edu.co  |
-|Johan Felipe Sarmiento| @FelipeSarmiento98|jf.sarmiento23@uniandes.edu.co|
+|Jhoan Felipe Sarmiento| @FelipeSarmiento98|jf.sarmiento23@uniandes.edu.co|
 |Hector Lopez|@hector-lopez-wizeline|hv.lopez@uniandes.edu.co|
 |Daniel Felipe Urrego |@dafur1900|d.urregor@uniandes.edu.co |
 
