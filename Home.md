@@ -1,3 +1,14 @@
+## Arquitecturas Agiles - Grupo 18
+
+### Integrantes
+|Nombre               |GitHub|Correo             |
+|---------------------|--------------------------|--------------------------|
+|Daniel Sierra Rincón |@dani-sie|dani-sie@uniandes.edu.co  |
+|Johan Felipe Sarmiento| @FelipeSarmiento98|jf.sarmiento23@uniandes.edu.co|
+|Hector Lopez|@hector-lopez-wizeline|hv.lopez@uniandes.edu.co|
+|Daniel Felipe Urrego |@dafur1900|d.urregor@uniandes.edu.co |
+
+
 #### Enunciado Proyecto
 * [Enunciado del Proyecto](Enunciado-del-Proyecto)
 #### Historias de arquitectura
