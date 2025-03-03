@@ -1,3 +1,5 @@
+## Listado de Historias de Arquitectura de Seguridad
+
 | Código  | Usuario   | Nombre                                              | Descripción                                                                                                                                                                  | Responsable |
 |---------|----------|-----------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
 | HUS001  | Vendedor | Protección de datos del pedido en transmisión       | Cuando envío la información de un pedido de mis clientes al sistema, quiero que solo personas autorizadas accedan a los datos para garantizar confidencialidad y evitar suplantación. | ...|
