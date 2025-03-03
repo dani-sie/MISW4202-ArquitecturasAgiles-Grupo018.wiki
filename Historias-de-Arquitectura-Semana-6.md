@@ -1,28 +1,14 @@
-## Listado de Historias de Arquitectura de Disponibilidad
-
-| Código  | Usuario           | Nombre                                  | Descripción                                                                                                                                                                  | Responsable         |
-|---------|-------------------|-----------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------|
-| HS001   |     |             |  ||
-| HS002   |     |             |  ||
-| HS003   |     |             |  ||
-| HS004   |     |             |  ||
-| HS005   |     |             |  ||
-| HS006   |     |             |  ||
-| HS007   |     |             |  ||
-| HS008   |     |             |  ||
-| HS009   |     |             |  ||
-| HS010   |     |             |  ||
-| HS011   |     |             |  ||
-| HS012   |     |             |  ||
-
-
-
-
-### Revisión
-| Criterio      | Comentario                                        | Realizado por         |
-|---------------|---------------------------------------------------|-----------------------|
-| Forma         |  | |
-| Completo      |  | |
-| Consistente   |  | |
-| Independiente |  | |
-
+| Código  | Usuario   | Nombre                                              | Descripción                                                                                                                                                                  | Responsable |
+|---------|----------|-----------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
+| HUS001  | Vendedor | Protección de datos del pedido en transmisión       | Cuando envío la información de un pedido de mis clientes al sistema, quiero que solo personas autorizadas accedan a los datos para garantizar confidencialidad y evitar suplantación. | Seguridad |
+| HUS002  | Vendedor | Restricción de acceso a datos almacenados del cliente | Cuando almaceno datos personales y de compra de mis clientes, quiero que solo usuarios legítimos accedan para preservar la confidencialidad y evitar suplantación de identidad. | Seguridad |
+| HUS003  | Comprador | Protección de datos de compra durante la transmisión | Cuando realizo un pedido en la tienda en línea, quiero que la dirección de entrega y el monto no se alteren durante la transmisión para garantizar la integridad.             | Seguridad |
+| HUS004  | Comprador | Protección contra modificaciones no autorizadas en pedidos | Cuando consulto un pedido creado, quiero que nadie pueda modificar la información de mi orden en la base de datos para mantener su integridad.                                | Seguridad |
+| HUS005  | Vendedor | Registro inalterable de transacciones en transmisión | Cuando registro una venta, quiero que cada transacción quede firmada y registrada para que ninguna de las partes pueda negarla después.                                        | Seguridad |
+| HUS006  | Comprador | Garantía de validez del pago y aceptación de compra | Cuando confirmo mi compra, quiero que exista un registro inviolable de mi aceptación y pago para no poder negar posteriormente la transacción.                               | Seguridad |
+| HUS007  | Vendedor | Cifrado de datos bancarios en transmisión           | Cuando transmito datos bancarios al procesador de pagos, quiero que la información viaje cifrada para preservar la confidencialidad y evitar divulgaciones no autorizadas.   | Seguridad |
+| HUS008  | Vendedor | Protección de información sensible almacenada       | Cuando guardo datos sensibles de mis clientes en la base de datos, quiero que estén cifrados y con acceso restringido para prevenir divulgación o robo.                      | Seguridad |
+| HUS009  | Comprador | Disponibilidad del sistema al comprar en línea     | Cuando accedo a mi carrito de compras, quiero poder navegar y completar la compra sin interrupciones para evitar ataques de denegación de servicio.                          | Seguridad |
+| HUS010  | Vendedor | Garantía de acceso a la base de datos sin bloqueos  | Cuando actualizo inventario o reviso pedidos, quiero que la plataforma permanezca disponible sin bloqueos para no afectar la continuidad de las ventas.                       | Seguridad |
+| HUS011  | Comprador | Control de permisos en solicitudes al servidor     | Cuando realizo peticiones al servidor, quiero que el sistema valide mis permisos para impedir que pueda escalar privilegios y acceder a funciones de administrador.           | Seguridad |
+| HUS012  | Vendedor | Restricción de accesos administrativos en la plataforma | Cuando gestiono mis productos, quiero que solo los administradores accedan a la configuración global para evitar elevación de privilegios no autorizada.                      | Seguridad |
